@@ -1,5 +1,5 @@
 (() => {
-  const BUSINESS_INQUIRY_EMAIL = "kimura.business.ai+inquiry@gmail.com";
+  const BUSINESS_INQUIRY_EMAIL = "contact@kimuraailab.com";
   const BUSINESS_LINE_URL = "https://lin.ee/6QQOmGI";
   const INSTAGRAM_URL = "https://www.instagram.com/kimura_ai_lab/";
   const DEFAULT_SUBJECT = "Kimura AI Lab｜コンテンツ制作についての相談";
