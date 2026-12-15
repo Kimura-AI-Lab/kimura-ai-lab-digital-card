@@ -1,7 +1,6 @@
 (() => {
   const BUSINESS_INQUIRY_EMAIL = "contact@kimuraailab.com";
   const BUSINESS_LINE_URL = "https://lin.ee/6QQOmGI";
-  const INSTAGRAM_URL = "https://www.instagram.com/kimura_ai_lab/";
   const DEFAULT_SUBJECT = "Kimura AI Lab｜コンテンツ制作についての相談";
 
   document.querySelectorAll("[data-business-inquiry]").forEach((link) => {
@@ -25,30 +24,6 @@
       lineLink.textContent = "LINEで相談する";
 
       container.insertBefore(lineLink, link);
-    }
-
-    const hasInstagramLink = Array.from(container.querySelectorAll("a")).some(
-      (item) => item.getAttribute("href") === INSTAGRAM_URL
-    );
-
-    if (hasInstagramLink) return;
-
-    const instagramLink = document.createElement("a");
-    instagramLink.className = "btn";
-    instagramLink.href = INSTAGRAM_URL;
-    instagramLink.target = "_blank";
-    instagramLink.rel = "noopener noreferrer";
-    instagramLink.setAttribute("aria-label", "Kimura AI LabのInstagramを開く");
-    instagramLink.textContent = "Instagram @kimura_ai_lab";
-
-    const noteLink = Array.from(container.querySelectorAll("a")).find(
-      (item) => item.getAttribute("href") === "https://note.com/kimura_ai_lab"
-    );
-
-    if (noteLink) {
-      container.insertBefore(instagramLink, noteLink);
-    } else {
-      container.appendChild(instagramLink);
     }
   });
 })();
