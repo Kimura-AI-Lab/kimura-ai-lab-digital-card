@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'sha256-cXgFu7LlDD/cde0MF3eLq/EkFn+bylos96gFprE7YvE=' https://www.googletagmanager.com; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; connect-src https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.google.com; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; manifest-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'sha256-cXgFu7LlDD/cde0MF3eLq/EkFn+bylos96gFprE7YvE=' https://www.googletagmanager.com; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; connect-src https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.google.com; base-uri 'none'; form-action 'none'">
   <meta name="robots" content="index,follow">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-E5EKMWMENX"></script>
@@ -20,7 +20,7 @@
   <meta property="og:title" content="コンテンツ一次制作 β版 — Kimura AI Lab">
   <meta property="og:description" content="メモ・箇条書き・既存資料・話した内容などをもとに、投稿や記事として使える初稿まで整理するKimura AI Labのコンテンツ一次制作 β版です。">
   <meta property="og:url" content="https://kimura-ai-lab.github.io/kimura-ai-lab-digital-card/services/content-production/index.html">
-  <meta property="og:image" content="https://kimura-ai-lab.github.io/kimura-ai-lab-digital-card/assets/social/og-card.png">
+  <meta property="og:image" content="https://kimura-ai-lab.github.io/kimura-ai-lab-digital-card/assets/social/og-card-d.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Kimura AI Lab アイデアを、使えるカタチに。">
@@ -80,8 +80,12 @@ footer{background:var(--dark);color:#91A3BA;padding:24px 0;border-top:1px solid 
 .review-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 @media(max-width:620px){.review-grid{grid-template-columns:1fr}.review-card p{min-height:0}.review-cover{max-width:168px}}
 </style>
-<link rel="icon" type="image/png" sizes="16x16" href="../../assets/brand/favicon-16.png">
-<link rel="icon" type="image/png" sizes="32x32" href="../../assets/brand/favicon-32.png">
+<link rel="icon" href="../../assets/brand/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/svg+xml" href="../../assets/brand/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/brand/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../assets/brand/favicon-16x16.png">
+<link rel="apple-touch-icon" href="../../assets/brand/apple-touch-icon.png">
+<link rel="manifest" href="../../assets/brand/site.webmanifest">
 <style id="official-brand-v1">
 .hero { background-color:#f4f7fb; background-image:url("../../assets/brand/hero-herringbone-19x14.png"); background-size:19px 14px; background-repeat:repeat; }
 .brand-lockup { flex:0 1 192px; width:192px; min-width:0; line-height:0; }
@@ -102,7 +106,7 @@ footer{background:var(--dark);color:#91A3BA;padding:24px 0;border-top:1px solid 
   <link rel="stylesheet" href="../../assets/fonts/ibm-plex-sans-jp/font.css">
 </head>
 <body>
-<header><div class="wrap nav"><div class="brand-area"><a class="brand brand-lockup" href="../../index.html"><img src="../../assets/brand/kimura-ai-lab-lockup-Bprime.svg" alt="Kimura AI Lab" width="654" height="149"></a><nav class="page-switch" aria-label="ページ切り替え"><a href="../../index.html">総合案内</a><a class="active" href="./index.html" aria-current="page">コンテンツ制作</a></nav></div><nav class="navlinks"><a href="#menu">Menu</a><a href="#flow">Flow</a><a href="#about-beta">β版について</a></nav></div></header>
+<header><div class="wrap nav"><div class="brand-area"><a class="brand brand-lockup" href="../../index.html"><img src="../../assets/brand/kimura-ai-lab-lockup-D.svg" alt="Kimura AI Lab" width="654" height="149"></a><nav class="page-switch" aria-label="ページ切り替え"><a href="../../index.html">総合案内</a><a class="active" href="./index.html" aria-current="page">コンテンツ制作</a></nav></div><nav class="navlinks"><a href="#menu">Menu</a><a href="#flow">Flow</a><a href="#about-beta">β版について</a></nav></div></header>
 <main>
   <section class="hero"><div class="wrap"><div class="eyebrow"><span class="dot"></span> Content Production <span style="text-transform:none">β</span></div><h1 class="page-title">手元の資料や<wbr>素材をもとに、<br>内容を確認しながら<wbr>初稿をつくります。</h1><p class="lead">メモ・箇条書き・既存資料・話した内容などをもとに、今回の成果物をKimura AI Lab側で作り、投稿や記事として使える形まで整理します。</p></div></section>
   <section><div class="wrap"><div class="kicker">For You</div><h2>こんなときに。</h2><div class="need-grid"><div class="need">発信したいことはあるが文章にまとめる時間がない</div><div class="need">SNSやLINEのお知らせまで手が回らない</div><div class="need">自分の経験や知識を記事にしたい</div><div class="need">サービス紹介文を整理したい</div><div class="need">頭の中にはあるが、うまく言語化できない</div><div class="need">AIを使いたいが、自分で全部やるのは大変</div></div></div></section>
